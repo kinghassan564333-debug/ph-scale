@@ -1,0 +1,55 @@
+body {
+  background-color: #bdeaf5;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  background-color: #00796b;
+  color: white;
+  padding: 10px 0;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.ph-scale {
+  width: 280px;
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.ph-box {
+  color: white;
+  font-weight: bold;
+  text-align: left;
+  padding: 10px 20px;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+/* Hover effect */
+.ph-box:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Realistic pH scale colors */
+.ph0  { background-color: #ff0000; } /* Strong Acid (Red) */
+.ph1  { background-color: #ff3300; }
+.ph2  { background-color: #ff6600; }
+.ph3  { background-color: #ff9900; }
+.ph4  { background-color: #ffcc00; }
+.ph5  { background-color: #ffff00; } /* Yellow */
+.ph6  { background-color: #ccff00; }
+.ph7  { background-color: #00ff00; color: #003300; } /* Neutral (Green) */
+.ph8  { background-color: #00ccff; }
+.ph9  { background-color: #0099ff; }
+.ph10 { background-color: #0066ff; }
+.ph11 { background-color: #0033cc; }
+.ph12 { background-color: #0000ff; } /* Deep Blue */
+.ph13 { background-color: #6600cc; }
+.ph14 { background-color: #9900cc; } /* Strong Base (Purple) */
